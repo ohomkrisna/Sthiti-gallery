@@ -1,0 +1,110 @@
+name: Extract and Rename Gallery
+
+on:
+  push:
+    paths:
+      - "Sthiti_gallery.zip"
+      - "gallery.json"
+      - ".github/workflows/extract-gallery.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Unzip and rename images
+        run: |
+          python3 - << 'EOF'
+          import json
+          import re
+          import shutil
+          import zipfile
+          from pathlib import Path
+
+          zip_path = Path("Sthiti_gallery.zip")
+          json_path = Path("gallery.json")
+          out_dir = Path("images")
+
+          if not zip_path.exists():
+              raise FileNotFoundError("Sthiti_gallery.zip পাওয়া যায়নি")
+          if not json_path.exists():
+              raise FileNotFoundError("gallery.json পাওয়া যায়নি")
+
+          gallery = json.loads(json_path.read_text(encoding="utf-8"))
+          hash_to_target = {
+              str(item["hash"]).lower(): item["filename"]
+              for item in gallery
+          }
+
+          if len(hash_to_target) != len(gallery):
+              raise ValueError("gallery.json-এ একই hash একাধিকবার আছে")
+
+          hash_re = re.compile(
+              r"_([0-9a-f]{8})(?:_2K)?\.(?:jpg|jpeg|png|webp)$",
+              re.IGNORECASE
+          )
+
+          if out_dir.exists():
+              shutil.rmtree(out_dir)
+          out_dir.mkdir(parents=True)
+
+          extracted = []
+          unmatched = []
+          used_names = set()
+
+          with zipfile.ZipFile(zip_path) as z:
+              files = [x for x in z.infolist() if not x.is_dir()]
+
+              if len(files) != len(gallery):
+                  raise ValueError(
+                      f"ছবি আছে {len(files)}টা, কিন্তু gallery.json-এ আছে {len(gallery)}টা"
+                  )
+
+              for info in files:
+                  match = hash_re.search(Path(info.filename).name)
+                  file_hash = match.group(1).lower() if match else None
+
+                  if file_hash not in hash_to_target:
+                      unmatched.append(info.filename)
+                      continue
+
+                  target_name = Path(hash_to_target[file_hash]).name
+
+                  if target_name in used_names:
+                      raise ValueError(f"একই নাম দুইবার এসেছে: {target_name}")
+
+                  used_names.add(target_name)
+
+                  with z.open(info) as src, open(out_dir / target_name, "wb") as dst:
+                      shutil.copyfileobj(src, dst)
+
+                  extracted.append(target_name)
+
+          if unmatched:
+              raise ValueError(f"Hash মেলেনি এমন ছবি: {unmatched}")
+
+          print(f"সফলভাবে {len(extracted)}টা ছবি images ফোল্ডারে রাখা হয়েছে")
+          EOF
+
+      - name: Commit and push extracted images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: extract and rename gallery images"
+            git push
+          fi
