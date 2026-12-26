@@ -1,0 +1,336 @@
+
+[
+  {
+    "id": 1,
+    "filename": "01.jpg",
+    "hash": "720a39e8",
+    "title": "Dhakeshwari National Temple",
+    "category": "temple",
+    "description": "Devotees gathered at Dhakeshwari National Temple, the historic Hindu shrine in Dhaka, Bangladesh.",
+    "original_name": "Devotees_at_Dhakeshwari_National…_720a39e8.jpg"
+  },
+  {
+    "id": 2,
+    "filename": "02.jpg",
+    "hash": "c592cb9d",
+    "title": "Ganga Aarti at Haridwar",
+    "category": "temple",
+    "description": "Priests performing the sacred evening Ganga Aarti with glowing oil lamps along the river ghat at Har Ki Pauri, Haridwar.",
+    "original_name": "Priests_performing_Ganga_aarti_c592cb9d.jpg"
+  },
+  {
+    "id": 3,
+    "filename": "03.jpg",
+    "hash": "1e3aae93",
+    "title": "Mayapur ISKCON Temple",
+    "category": "temple",
+    "description": "Grand dome and temple complex of the ISKCON Temple in Mayapur, West Bengal, a major center of Gaudiya Vaishnavism.",
+    "original_name": "Mayapur_ISKCON_Temple_dome_and_1e3aae93.jpg"
+  },
+  {
+    "id": 4,
+    "filename": "04.jpg",
+    "hash": "d3acf78c",
+    "title": "Kalighat Kali Temple",
+    "category": "temple",
+    "description": "Devotees carrying red hibiscus flowers and offerings in front of the traditional Bengal-style Kali temple courtyard.",
+    "original_name": "Devotees_carrying_flowers_at_temple_d3acf78c.jpg"
+  },
+  {
+    "id": 5,
+    "filename": "05.jpg",
+    "hash": "8ca7fa5e",
+    "title": "Tarapith Temple",
+    "category": "temple",
+    "description": "Pilgrims visiting the sacred Tarapith Temple in West Bengal, dedicated to Goddess Tara.",
+    "original_name": "Devotees_at_Tarapith_temple_8ca7fa5e.jpg"
+  },
+  {
+    "id": 6,
+    "filename": "06.jpg",
+    "hash": "7c6b653a",
+    "title": "Kamakhya Temple",
+    "category": "temple",
+    "description": "Devotees visiting the revered Kamakhya Temple atop Nilachal Hill in Guwahati, Assam, one of the oldest Shakti Peethas.",
+    "original_name": "Devotees_visiting_Kamakhya_Temple_7c6b653a.jpg"
+  },
+  {
+    "id": 7,
+    "filename": "07.jpg",
+    "hash": "1c739088",
+    "title": "Dakshineswar Kali Temple",
+    "category": "temple",
+    "description": "Dakshineswar Kali Temple glowing at sunrise along the banks of the Hooghly River in Kolkata.",
+    "original_name": "Dakshineswar_Kali_Temple_at_sunrise_1c739088.jpg"
+  },
+  {
+    "id": 8,
+    "filename": "08.jpg",
+    "hash": "21a4de6a",
+    "title": "Ramanathaswamy Temple Corridor",
+    "category": "temple",
+    "description": "The magnificent carved pillared corridor of Ramanathaswamy Temple in Rameswaram, Tamil Nadu.",
+    "original_name": "Ramanathaswamy_Temple_corridor_w…_21a4de6a.jpg"
+  },
+  {
+    "id": 9,
+    "filename": "09.jpg",
+    "hash": "84f39d91",
+    "title": "Dwarkadhish Temple",
+    "category": "temple",
+    "description": "The towering spire of Dwarkadhish Temple rising near the Arabian Sea coast in Dwarka, Gujarat.",
+    "original_name": "Dwarkadhish_Temple_near_sea_84f39d91.jpg"
+  },
+  {
+    "id": 10,
+    "filename": "10.jpg",
+    "hash": "480185e7",
+    "title": "Badrinath Temple",
+    "category": "temple",
+    "description": "The vibrant facade of Badrinath Temple situated beside the Alaknanda River in the Himalayas of Uttarakhand.",
+    "original_name": "Badrinath_Temple_facade_by_river_480185e7.jpg"
+  },
+  {
+    "id": 11,
+    "filename": "11.jpg",
+    "hash": "21fdbeeb",
+    "title": "Somnath Temple",
+    "category": "temple",
+    "description": "The historic Somnath Temple standing majestically by the Arabian Sea in Gujarat, the first of the twelve Jyotirlingas.",
+    "original_name": "Somnath_Temple_by_Arabian_Sea_21fdbeeb.jpg"
+  },
+  {
+    "id": 12,
+    "filename": "12.jpg",
+    "hash": "6caf9d75",
+    "title": "Vaishno Devi Temple",
+    "category": "temple",
+    "description": "The sacred mountain shrine of Vaishno Devi illuminated against the evening sky at dusk in Jammu and Kashmir.",
+    "original_name": "Vaishno_Devi_temple_at_dusk_6caf9d75_2K.jpg"
+  },
+  {
+    "id": 13,
+    "filename": "13.jpg",
+    "hash": "bc2a22bd",
+    "title": "Mahakaleshwar Temple",
+    "category": "temple",
+    "description": "Devotees visiting the sacred Mahakaleshwar Temple in Ujjain, Madhya Pradesh, one of the twelve Jyotirlingas.",
+    "original_name": "Devotees_at_Mahakaleshwar_Temple_bc2a22bd.jpg"
+  },
+  {
+    "id": 14,
+    "filename": "14.jpg",
+    "hash": "9bd7a005",
+    "title": "Tirupati Balaji Temple",
+    "category": "temple",
+    "description": "Pilgrims waiting in organized queues before the golden gopuram of Sri Venkateswara Temple in Tirumala, Andhra Pradesh.",
+    "original_name": "Devotees_queue_at_temple_9bd7a005.jpg"
+  },
+  {
+    "id": 15,
+    "filename": "15.jpg",
+    "hash": "272cbbca",
+    "title": "Jagannath Temple, Puri",
+    "category": "temple",
+    "description": "Devotees gathered before the grand Jagannath Temple in Puri, Odisha, one of the four Char Dham pilgrimage sites.",
+    "original_name": "Devotees_at_Jagannath_Temple_Puri_272cbbca.jpg"
+  },
+  {
+    "id": 16,
+    "filename": "16.jpg",
+    "hash": "09468c45",
+    "title": "Ram Mandir, Ayodhya",
+    "category": "temple",
+    "description": "The intricately carved sandstone architecture of Sri Ram Janmabhoomi Mandir in Ayodhya, Uttar Pradesh.",
+    "original_name": "Ram_Mandir_Ayodhya_sandstone_temple_09468c45.jpg"
+  },
+  {
+    "id": 17,
+    "filename": "17.jpg",
+    "hash": "30d9b235",
+    "title": "Kedarnath Temple",
+    "category": "temple",
+    "description": "Pilgrims visiting the ancient stone Kedarnath Temple set amidst the snow-capped peaks of the Garhwal Himalayas.",
+    "original_name": "Pilgrims_visiting_Kedarnath_Temple_30d9b235.jpg"
+  },
+  {
+    "id": 18,
+    "filename": "18.jpg",
+    "hash": "fea5e1eb",
+    "title": "Prem Mandir, Vrindavan",
+    "category": "temple",
+    "description": "The white marble Prem Mandir in Vrindavan glowing with colorful illumination at night.",
+    "original_name": "Prem_Mandir_illuminated_at_night_fea5e1eb.jpg"
+  },
+  {
+    "id": 19,
+    "filename": "19.jpg",
+    "hash": "670869e2",
+    "title": "Lord Krishna",
+    "category": "deity",
+    "description": "Lord Krishna gracefully playing the bansuri flute in a serene devotional portrayal.",
+    "original_name": "Lord_Krishna_playing_flute_670869e2_2K.jpg"
+  },
+  {
+    "id": 20,
+    "filename": "20.jpg",
+    "hash": "c76aa155",
+    "title": "Kashi Vishwanath Temple",
+    "category": "temple",
+    "description": "Kashi Vishwanath Temple bathed in golden morning light at sunrise in Varanasi, Uttar Pradesh.",
+    "original_name": "Kashi_Vishwanath_Temple_at_sunrise_c76aa155.jpg"
+  },
+  {
+    "id": 21,
+    "filename": "21.jpg",
+    "hash": "66fa2d94",
+    "title": "Lord Surya",
+    "category": "deity",
+    "description": "Lord Surya, the radiant Sun God, riding his celestial chariot across the sky.",
+    "original_name": "Lord_Surya_riding_chariot_66fa2d94_2K.jpg"
+  },
+  {
+    "id": 22,
+    "filename": "22.jpg",
+    "hash": "4097b7f2",
+    "title": "Pashupatinath Temple",
+    "category": "temple",
+    "description": "Sacred evening aarti glowing along the Bagmati River at Pashupatinath Temple in Kathmandu, Nepal.",
+    "original_name": "Pashupatinath_Temple_evening_aarti_4097b7f2.jpg"
+  },
+  {
+    "id": 23,
+    "filename": "23.jpg",
+    "hash": "1055fb38",
+    "title": "Lord Jagannath, Balabhadra & Subhadra",
+    "category": "deity",
+    "description": "Traditional devotional portrait of the sacred Puri Trinity—Balabhadra, Subhadra, and Lord Jagannath—adorned with garlands inside a stone shrine.",
+    "original_name": "Devotional_portrait_of_deities_1055fb38_2K.jpg"
+  },
+  {
+    "id": 24,
+    "filename": "24.jpg",
+    "hash": "79287a9a",
+    "title": "Lord Shani",
+    "category": "deity",
+    "description": "Lord Shani Dev depicted in regal dark attire holding a bow, symbolizing justice and karma.",
+    "original_name": "Lord_Shani_holding_bow_79287a9a.jpg"
+  },
+  {
+    "id": 25,
+    "filename": "25.jpg",
+    "hash": "475c6b51",
+    "title": "Lord Kartikeya",
+    "category": "deity",
+    "description": "Lord Kartikeya, the god of war and victory, holding his sacred spear (vel).",
+    "original_name": "Lord_Kartikeya_holding_spear_475c6b51.jpg"
+  },
+  {
+    "id": 26,
+    "filename": "26.jpg",
+    "hash": "c0357260",
+    "title": "Shiva and Parvati",
+    "category": "deity",
+    "description": "Lord Shiva and Goddess Parvati seated together in peaceful divine harmony.",
+    "original_name": "Shiva_and_Parvati_seated_together_c0357260.jpg"
+  },
+  {
+    "id": 27,
+    "filename": "27.jpg",
+    "hash": "df743cca",
+    "title": "Goddess Manasa",
+    "category": "deity",
+    "description": "Goddess Manasa depicted holding a lotus with sacred serpents symbolizing protection and devotion.",
+    "original_name": "Goddess_Manasa_holding_lotus_and…_df743cca.jpg"
+  },
+  {
+    "id": 28,
+    "filename": "28.jpg",
+    "hash": "1c5948d7",
+    "title": "Goddess Saraswati",
+    "category": "deity",
+    "description": "Goddess Saraswati, the deity of knowledge, wisdom, and music, playing the veena.",
+    "original_name": "Goddess_Saraswati_playing_veena_1c5948d7.jpg"
+  },
+  {
+    "id": 29,
+    "filename": "29.jpg",
+    "hash": "c182eb44",
+    "title": "Lord Shiva as Nataraja",
+    "category": "deity",
+    "description": "Lord Shiva performing the cosmic dance of creation and transformation as Nataraja.",
+    "original_name": "Shiva_dancing_as_cosmic_dancer_c182eb44.jpg"
+  },
+  {
+    "id": 30,
+    "filename": "30.jpg",
+    "hash": "6a3919c0",
+    "title": "Radha and Krishna",
+    "category": "deity",
+    "description": "Divine couple Radha and Krishna together as Krishna plays the flute in devotion.",
+    "original_name": "Radha_and_Krishna_playing_flute_6a3919c0.jpg"
+  },
+  {
+    "id": 31,
+    "filename": "31.jpg",
+    "hash": "2839882a",
+    "title": "Lord Vishnu",
+    "category": "deity",
+    "description": "Lord Vishnu, the preserver of the universe, holding his divine emblems—conch, discus, mace, and lotus.",
+    "original_name": "Lord_Vishnu_holding_divine_items_2839882a.jpg"
+  },
+  {
+    "id": 32,
+    "filename": "32.jpg",
+    "hash": "51e11b73",
+    "title": "Goddess Kali",
+    "category": "deity",
+    "description": "Goddess Kali, the fierce embodiment of divine power and time, standing upon Lord Shiva.",
+    "original_name": "Goddess_Kali_standing_on_Shiva_51e11b73.jpg"
+  },
+  {
+    "id": 33,
+    "filename": "33.jpg",
+    "hash": "23657338",
+    "title": "Lord Rama",
+    "category": "deity",
+    "description": "Lord Rama holding his bow, symbolizing righteousness, courage, and dharma.",
+    "original_name": "Lord_Rama_holding_bow_23657338_2K.jpg"
+  },
+  {
+    "id": 34,
+    "filename": "34.jpg",
+    "hash": "5504a517",
+    "title": "Lord Hanuman",
+    "category": "deity",
+    "description": "Lord Hanuman kneeling humbly with folded hands in unwavering devotion.",
+    "original_name": "Hanuman_kneeling_with_folded_hands_5504a517_2K.jpg"
+  },
+  {
+    "id": 35,
+    "filename": "35.jpg",
+    "hash": "9ffbe225",
+    "title": "Goddess Lakshmi",
+    "category": "deity",
+    "description": "Goddess Lakshmi, the deity of wealth and prosperity, bestowing sacred gold coins.",
+    "original_name": "Goddess_Lakshmi_holding_gold_coins_9ffbe225.jpg"
+  },
+  {
+    "id": 36,
+    "filename": "36.jpg",
+    "hash": "70e7dcca",
+    "title": "Lord Ganesha",
+    "category": "deity",
+    "description": "Lord Ganesha, the remover of obstacles, warmly holding his favorite sweet modak.",
+    "original_name": "Lord_Ganesha_holding_modak_70e7dcca.jpg"
+  },
+  {
+    "id": 37,
+    "filename": "37.jpg",
+    "hash": "012a648e",
+    "title": "Goddess Durga",
+    "category": "deity",
+    "description": "Goddess Durga riding her majestic lion, symbolizing supreme strength and triumph over evil.",
+    "original_name": "Goddess_Durga_riding_lion_012a648e.jpg"
+  }
+]
